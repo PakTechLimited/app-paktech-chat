@@ -1,5 +1,5 @@
 #checkov:skip=CKV_DOCKER_2: Kubernetes ignores HEALTHCHECK; the Helm chart defines readiness and liveness probes on /api/v1/health.
-FROM python:3.11-slim
+FROM python:3.13-slim
 
 RUN groupadd --gid 1001 appgroup && \
     useradd --uid 1001 --gid appgroup --shell /bin/bash --create-home appuser
